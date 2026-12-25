@@ -385,7 +385,7 @@ export function App() {
                   cube={displayCube}
                   activeTurn={activeTurn}
                   highlightMove={activeTurn?.move ?? currentMove}
-                  size={390}
+                  size={440}
                   isDark={isDark}
                 />
               </div>

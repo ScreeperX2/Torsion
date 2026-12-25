@@ -114,18 +114,18 @@ export const Cube3DCanvas: React.FC<Cube3DCanvasProps> = ({
     ctx.clearRect(0, 0, w, h);
 
     // Subtle ground shadow beneath cube
-    const shadowGrad = ctx.createRadialGradient(w / 2, h * 0.87, 8, w / 2, h * 0.87, w * 0.34);
-    shadowGrad.addColorStop(0, isDark ? 'rgba(0,0,0,0.55)' : 'rgba(15,17,21,0.12)');
+    const shadowGrad = ctx.createRadialGradient(w / 2, h * 0.89, 8, w / 2, h * 0.89, w * 0.3);
+    shadowGrad.addColorStop(0, isDark ? 'rgba(0,0,0,0.48)' : 'rgba(15,17,21,0.11)');
     shadowGrad.addColorStop(1, 'rgba(0,0,0,0)');
     ctx.fillStyle = shadowGrad;
     ctx.beginPath();
-    ctx.ellipse(w / 2, h * 0.87, w * 0.34, h * 0.06, 0, 0, Math.PI * 2);
+    ctx.ellipse(w / 2, h * 0.89, w * 0.3, h * 0.048, 0, 0, Math.PI * 2);
     ctx.fill();
 
-    const fov = Math.min(w, h) * 3.1;
-    const camDist = 17.5;
+    const fov = Math.min(w, h) * 1.18;
+    const camDist = 22.0;
     const cx = w / 2;
-    const cy = h * 0.485;
+    const cy = h * 0.49;
 
     const project = (v: Vec3) => {
       const r1 = rotateVec(v, 'y', yaw);

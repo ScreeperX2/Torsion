@@ -215,8 +215,8 @@ def fill_convex_quad(buf: bytearray, w: int, h: int, pts, color, edge_color=None
 
 def render_frame(cube, active_token: str | None, progress: float, yaw: float, pitch: float) -> bytes:
     buf = bytearray(BG * (SIZE * SIZE))
-    fov = SIZE * 3.1
-    cam_dist = 17.5
+    fov = SIZE * 1.18
+    cam_dist = 22.0
     cx = SIZE * 0.5
     cy = SIZE * 0.5
 

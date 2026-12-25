@@ -141,7 +141,7 @@ export const TutorialView: React.FC<TutorialViewProps> = ({ catalog, isDark }) =
               {/* 2. Looping 4x4 cube animation rendered directly below the code/text */}
               <div
                 className={`flex items-center justify-center p-2 ${
-                  isParity ? 'lg:w-[300px] lg:border-l' : 'border-t'
+                  isParity ? 'lg:w-[320px] lg:border-l' : 'border-t'
                 }`}
                 style={{
                   borderColor: 'var(--border-hairline)',
@@ -150,7 +150,7 @@ export const TutorialView: React.FC<TutorialViewProps> = ({ catalog, isDark }) =
               >
                 <Cube3DCanvas
                   cube={solvedCube}
-                  size={isParity ? 220 : 186}
+                  size={isParity ? 250 : 215}
                   loopMoves={card.moves}
                   loopSpeed={isParity ? 1.1 : 1}
                   isDark={isDark}
