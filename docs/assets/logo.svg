@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Torsion logo">
+  <defs>
+    <!-- Matte obsidian squircle background gradient -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111116" />
+      <stop offset="55%" stop-color="#0A0A0D" />
+      <stop offset="100%" stop-color="#070709" />
+    </linearGradient>
+
+    <!-- Subtle inner border highlight -->
+    <linearGradient id="bezel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2A2A34" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#18181F" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#23232B" stop-opacity="0.55" />
+    </linearGradient>
+
+    <!-- Top-left crisp white tile -->
+    <linearGradient id="tileWhite" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#ECEEF2" />
+    </linearGradient>
+
+    <!-- Bottom slate tiles -->
+    <linearGradient id="tileSlate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#536273" />
+      <stop offset="100%" stop-color="#445261" />
+    </linearGradient>
+
+    <!-- Top-right tilted periwinkle/indigo accent tile -->
+    <linearGradient id="tileAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B96FF" />
+      <stop offset="100%" stop-color="#6F7CF0" />
+    </linearGradient>
+
+    <!-- Soft ambient shadow beneath the rotated tile -->
+    <filter id="accentShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#5C6AE8" flood-opacity="0.28" />
+    </filter>
+
+    <!-- Subtle grounding shadow for flat tiles -->
+    <filter id="tileShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <!-- Rounded squircle container -->
+  <rect x="8" y="8" width="496" height="496" rx="112" ry="112" fill="url(#bg)" />
+  <rect x="9.5" y="9.5" width="493" height="493" rx="110.5" ry="110.5" fill="none" stroke="url(#bezel)" stroke-width="3" />
+
+  <!-- Subtle radial ambient glow behind tilted tile -->
+  <circle cx="332" cy="176" r="105" fill="#7A86F5" opacity="0.09" />
+
+  <!-- Bottom-left slate tile -->
+  <g filter="url(#tileShadow)">
+    <rect x="128" y="266" width="118" height="118" rx="18" ry="18" fill="url(#tileSlate)" />
+    <rect x="129" y="267" width="116" height="116" rx="17" ry="17" fill="none" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="2" />
+  </g>
+
+  <!-- Bottom-right slate tile -->
+  <g filter="url(#tileShadow)">
+    <rect x="266" y="266" width="118" height="118" rx="18" ry="18" fill="url(#tileSlate)" />
+    <rect x="267" y="267" width="116" height="116" rx="17" ry="17" fill="none" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="2" />
+  </g>
+
+  <!-- Top-left crisp white tile -->
+  <g filter="url(#tileShadow)">
+    <rect x="128" y="128" width="118" height="118" rx="18" ry="18" fill="url(#tileWhite)" />
+    <rect x="129" y="129" width="116" height="116" rx="17" ry="17" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="2" />
+  </g>
+
+  <!-- Top-right tilted periwinkle tile (the signature Torsion twist) -->
+  <g transform="translate(332 178) rotate(19)" filter="url(#accentShadow)">
+    <rect x="-59" y="-59" width="118" height="118" rx="18" ry="18" fill="url(#tileAccent)" />
+    <rect x="-58" y="-58" width="116" height="116" rx="17" ry="17" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2" />
+  </g>
+</svg>
